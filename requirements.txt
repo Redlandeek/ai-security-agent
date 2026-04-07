@@ -1,0 +1,15 @@
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-core==0.3.63
+faiss-cpu
+rank-bm25
+sentence-transformers
+transformers==4.46.3
+accelerate
+bitsandbytes
+datasets
+requests
+networkx
+spacy
+pypdf
+torch
